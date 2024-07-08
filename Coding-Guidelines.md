@@ -1,6 +1,6 @@
 ## Classes
 
-When organizing your class members, follow this structure for clarity and consistency:
+When organizing class members, follow this structure for clarity and consistency:
 
 1. **Override Members**
 2. **Public Members**
