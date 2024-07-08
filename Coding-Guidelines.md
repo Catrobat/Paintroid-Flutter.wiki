@@ -1,5 +1,6 @@
-Use the following structure for clarity and consistency
+File Structure
 ---
+Use the following structure for clarity and consistency:
 
 ### Classes
 1. **Override Members**
