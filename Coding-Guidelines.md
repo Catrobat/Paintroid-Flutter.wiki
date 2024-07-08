@@ -1,7 +1,7 @@
-## Classes
+Use the following structure for clarity and consistency
+---
 
-When organizing class members, follow this structure for clarity and consistency:
-
+### Classes
 1. **Override Members**
 2. **Public Members**
 3. **Private Members**
